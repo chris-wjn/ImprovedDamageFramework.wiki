@@ -7,3 +7,4 @@ public static double armourFormula(double d) {
         if (d < 0) return -100/(1 + Math.exp((d/10) + 2));
         return 100/(1 + Math.exp((-d/10) + 2));
 }
+```
