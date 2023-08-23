@@ -8,3 +8,6 @@ public static double armourFormula(double d) {
         return 100/(1 + Math.exp((-d/10) + 2));
 }
 ```
+After grabbing all these values, we pass them into the PreDamageMultipliersEvent so myself and other modders can use the values if they wish.
+### Calculating Force/Weight multiplier and Damage Class multipliers.
+After 
