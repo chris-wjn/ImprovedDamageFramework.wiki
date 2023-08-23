@@ -1,10 +1,2 @@
-# Elements
-These are the primary attributes used by IDF to implement the new damage system. Each element has a damage and defence attribute that is applied to every mob and player, like the vanilla Attack Damage and Armor attributes.
-### Physical
-Physical damage and defence are simply the Attack Damage and Armor attributes from vanilla Minecraft renamed to fit in with the new system.
-### Fire
-### Water
-### Lightning
-### Magic
-### Dark
-### Holy
+###Elements
+There are 7 elements in IDF. Physical, Fire, Water, Lightning, Magic, Dark, and Holy. Each element has a "damage" attribute and a "defence" attribute (i.e the player and all mobs have a fire damage attribute, fire defence attribute, water damage attribute, etc...). Physical damage is literally the Attack Damage and Armor attributes from vanilla Minecraft but renamed to fit in with the other elements.
