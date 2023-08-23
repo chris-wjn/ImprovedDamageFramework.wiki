@@ -11,7 +11,7 @@ Damage Classes are multipliers for types of damage that you might find in the ga
 ### Lifesteal
 Lifesteal is a percentage value from 0 - 100 that heals that much percentage of an attack's post-mitigation damage.
 ### Crit Chance and Crit Damage
-Crit chance is a percentage value from 0 - 100 that represents your chance to crit on an attack. Crit damage is also a percentage value, but has no limit. It is by default 150% (vanilla) and in theory can go into the negatives, where then your crits would actually do less damage.
+Crit chance is a percentage value from 0 - 100 that represents your chance to crit on an attack. Crit damage is also a percentage value, but has no limit. It is by default 150% (vanilla) and in theory can go below 100, where then your crits would actually do less damage.
 ### Evasion
 Evasion is a percentage value from 0 - 100 that represents your chance to dodge an attack. Dodging an attack simply means the attack is canceled and no damage or effects are applied.
 ### Armour Penetration
