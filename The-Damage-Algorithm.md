@@ -29,7 +29,7 @@ For the general protection enchantment (Protection), we instead reduce by 1.875%
 
 Then we calculate the resistance potion effect on the defender. For each level of resistance, all of the defender's reduction values are increased by 20%.
 
-Finally, we hurt the target's armour using the vanilla LivingEntity$hurtArmor method, passing in the total damage so far as a parameter.
+Finally, we hurt the target's armour using the vanilla `LivingEntity$hurtArmor` method, passing in the total damage so far as a parameter.
 ### PostMitigationDamageEvent
 In the last section of the damage handler, we first factor in armour penetration to the physical damage reduction percentage.
 
