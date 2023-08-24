@@ -21,5 +21,19 @@ The actual contents of the files are pretty self-explanatory. In the files suffi
   - If you're trying to "convert" a weapon's damage from physical to something else, you have to add a negative modifier equal to the weapons regular damage. Again using the example of an Enchanter's Sword from Ars Nouveau: If I were trying to make this sword do entirely magic damage, I would put -7 physical damage and +7 magic damage in the _flat file.
 
 # Entity Data
+Here will be where you can edit the attributes of any mobs in the game. The file will auto-populate itself from every EntityType in your game that isn't the MobCategory "misc". This is to avoid having things like ArrowEntities in the file. The problem is that for some reason Mojang decided an Iron Golem is a misc entity. Logical.
 
+I had to manually add the Iron Golem to the default config. You won't have to, as the file will pull from my default config, but there may be mobs that are registered as misc from other mods. Be warned. Your game will not crash and everything will still run as expected, but these mobs will be incredibly weak as they will have 0 weight and 0 defences.
+
+In this file you will find:
+- "Damage Class" is the damage class the mob deals (unless overridden by a held item) and must be one of:
+  - "strike"
+  - "pierce"
+  - "slash"
+- "Modifier Tags" are a list of tags I personally created to make it easier to template mobs that are similar. You can add any number of tags including duplicates.
+  - "TINY" +3Force, +2Weight, +5Physical Defence, +10%Speed
+  - "SMALL" +4Force, +3Weight, +7Physical Defence
+  - "MEDIUM" +7Force, +5Weight, +11Physical Defence
+  - "LARGE" +8Force, +6Weight, +14Physical Defence
+  - "GIANT" +10Force, +8Weight, +20Physical Defence, -10%Speed
 # Source Catcher
