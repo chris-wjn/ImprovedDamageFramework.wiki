@@ -51,4 +51,7 @@ In this file you will find:
   - "PENETRABLE" +0.25Pierce
   - "FLAMMABLE" -10Fire Defence
   - "EVASIVE" +25%Evasion
+- The damage class values default at 1.0 because that is the mob's exact value, not a modifier
+- Movement Speed defaults at 1.0 because it is a MULTIPLIER. i.e. setting this to 1.1 will make a mob move 10% faster. This is done because all mobs have a different movement speed, so it would be annoying to have to find the default value for all of them.
+- Everything else works as an addition modifier to the mob's attributes. They are added on top of what is already given by the modifier tags.
 # Source Catcher
