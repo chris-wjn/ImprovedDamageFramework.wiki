@@ -1,0 +1,22 @@
+# Weapon/Armour files
+In these files, you'll find _mostly_ every piece of equipment in your game (including mods). The way this list populates is by first taking the default config, which only includes vanilla items, and then going through a list of all registered items during startup and adding items with mainhand modifiers to the weapon files and items with armour slot modifiers to the armour files.
+
+If there is equipment that didn't get auto-included in either of these files, you can manually add them by simply using the same format as seen in the files already. Items cannot be in both armour and weapon files at the same time. Do not try this.
+
+It is very important for IDF that all equipment is in these files, as if they are not they will not be seen as equipment by the mod and likely will not work. You can easily tell if they are in the file by CTRL+F'ing the name or in-game if they don't have an IDF-style tooltip.
+
+The actual contents of the files are pretty self-explanatory. In the files suffixed "_flat", values will be added as addition operation modifiers (Operation 0). In the files suffixed "_multiply", values will be added as total multiplication modifiers (Operation 2). I'd recommend reading up on the attribute modifier wiki page before messing with the multiply files.
+
+### Things to keep in mind
+- Modifiers are added to the item's MAIN ITEM SLOT according to `LivingEntity$getEquipmentSlotForItem`. For example, adding +4 fire damage to a chainmail chestplate will give you +4 fire damage when the chestplate is equipped in the CHEST SLOT, not holding it in your hand.
+- Keep in mind how attributes work, it can get a bit confusing even for me.
+  - Ranged? and Thrown? are for if the weapon can be thrown like a trident or if it's meant to be used like a bow. This is important because weapons tagged as ranged will not do their damage when swung like a sword. If you don't tag a thrown weapon as thrown it will not do its bonus damage when thrown.
+  - The default movement speed for a player is 0.1
+  - The default attack speed for a player is 4.0
+  - To give a weapon "vanilla" knockback, add 0.4
+  - 0.1 knockback resistance = 10% knockback resistance
+  - Lifesteal, Crit Chance, Crit Damage, Armour Pen, and Evasion are percentage values from 0-100
+  - Damage Class multipliers are multipliers where 1.0 = 1x, 2.0 = 2x, 0.5 = 0.5x, etc..
+
+# Entity Data
+# Source Catcher
