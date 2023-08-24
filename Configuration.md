@@ -31,9 +31,24 @@ In this file you will find:
   - "pierce"
   - "slash"
 - "Modifier Tags" are a list of tags I personally created to make it easier to template mobs that are similar. You can add any number of tags including duplicates.
-  - "TINY" +3Force, +2Weight, +5Physical Defence, +10%Speed
+  - "TINY" +3Force, +2Weight, +5Physical Defence, 1.1xSpeed
   - "SMALL" +4Force, +3Weight, +7Physical Defence
   - "MEDIUM" +7Force, +5Weight, +11Physical Defence
   - "LARGE" +8Force, +6Weight, +14Physical Defence
-  - "GIANT" +10Force, +8Weight, +20Physical Defence, -10%Speed
+  - "GIANT" +10Force, +8Weight, +20Physical Defence, 0.9xSpeed
+  - "AETHER" -1Weight, +10Lightning Defence, -10Dark Defence, +10Holy Defence
+  - "NETHER" +10Fire Defence, -10Water Defence
+  - "END" -10Water Defence, +10Magic Defence
+  - "MAGICAL" -10Physical Defence, +10Magic Defence,
+  - "AQUATIC" +10Fire Defence, +10Water Defence, -20Lightning Defence
+  - "LIVING" -10Dark Defence, +10Holy Defence
+  - "UNDEAD" +10Dark Defence, -10Holy Defence
+  - "SHELLED" -0.25Slash
+  - "SOFT" +0.25Slash
+  - "STURDY" -0.25Strike
+  - "FRAGILE" +0.25Strike
+  - "IMPENETRABLE" -0.25Pierce
+  - "PENETRABLE" +0.25Pierce
+  - "FLAMMABLE" -10Fire Defence
+  - "EVASIVE" +25%Evasion
 # Source Catcher
