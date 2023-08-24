@@ -57,3 +57,4 @@ In this file you will find:
 - Crit is useless for mobs as of now as they can't crit.
 - I have no clue what attack speed does for mobs
 # Source Catcher
+This file is a bit more technical than the other two, and requires a bit of backend knowledge to use properly. It was specifically made for pack creators to include damage sources that are not in vanilla Minecraft. There is an example value in there for MrCrayfish's gun mod that tells IDF what to do with bullet damage. Each entry should take a DamageSource object's msgId. The element values in the JSON object are conversion ratios and should total no greater than 1. Any leftover damage will be left as physical damage. So, having 0.25 for magic, 0.25 for fire, and 0 for everything else means the source will be converted to do 25% fire damage, 25% magic damage, and 50% physical damage. The armour penetration and lifesteal values should be 0 - 100. True damage is damage that ignores any defence.
