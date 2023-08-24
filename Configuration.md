@@ -11,12 +11,15 @@ The actual contents of the files are pretty self-explanatory. In the files suffi
 - Modifiers are added to the item's MAIN ITEM SLOT according to `LivingEntity$getEquipmentSlotForItem`. For example, adding +4 fire damage to a chainmail chestplate will give you +4 fire damage when the chestplate is equipped in the CHEST SLOT, not holding it in your hand.
 - Keep in mind how attributes work, it can get a bit confusing even for me.
   - Ranged? and Thrown? are for if the weapon can be thrown like a trident or if it's meant to be used like a bow. This is important because weapons tagged as ranged will not do their damage when swung like a sword. If you don't tag a thrown weapon as thrown it will not do its bonus damage when thrown.
+  - With IDF's changes, the default physical damage for a player is 2 instead of 1, and the default max hp is 100 instead of 20.
   - The default movement speed for a player is 0.1
   - The default attack speed for a player is 4.0
   - To give a weapon "vanilla" knockback, add 0.4
   - 0.1 knockback resistance = 10% knockback resistance
   - Lifesteal, Crit Chance, Crit Damage, Armour Pen, and Evasion are percentage values from 0-100
   - Damage Class multipliers are multipliers where 1.0 = 1x, 2.0 = 2x, 0.5 = 0.5x, etc..
+  - If you're trying to "convert" a weapon's damage from physical to something else, you have to add a negative modifier equal to the weapons regular damage. Again using the example of an Enchanter's Sword from Ars Nouveau: If I were trying to make this sword do entirely magic damage, I would put -7 physical damage and +7 magic damage in the _flat file.
 
 # Entity Data
+
 # Source Catcher
