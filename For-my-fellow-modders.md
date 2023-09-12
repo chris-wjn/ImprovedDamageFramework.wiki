@@ -1,6 +1,9 @@
 # Adding IDF to your dev environment
 use cursemaven and go search for my project on curseforge
 
+#Creating an Icon for your attribute
+You can add attributes for your mod's custom attributes by creating a new font (look at the wiki for how to do this) and then making a localization entry called "idf.icon.[ENTER ATTRIBUTE DESCRIPTION ID HERE]". IDF's icons are done in 16x16.
+
 One thing to note, and I'm sorry this is the case - up until late in development force was called weight, weight was called defence, and the defence attributes were called resistance. I later changed this for clarity, but many variables meant to represent force around my code are named weight, wgt, wt, or something like that. Sorry if it's confusing.
 # Creating Weapons and Armour with IDF
 I have created subclasses of SwordItem, DiggerItem, ArmorItem, and my own IDFTier and IDFArmourMaterial classes for you to use to create custom equipment (I just realized I made these classes with Canadian spelling for armour, sorry to all my American friends out there).
