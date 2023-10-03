@@ -17,7 +17,7 @@ The target is then knocked back by the attack's knockback value multiplied by $M
 
 We then take the defender's damage class multiplier for the attack's damage class. We will call this multiplier $M_2$.
 
-Finally, every damage value in the attack (physical, fire, water, etc...) is multiplied by both of these multipliers as such $D = D \times M_1 \times M_2$.
+Finally, every damage value in the attack (physical, fire, water, etc...) is multiplied by both of these multipliers such that $D = D \times M_1 \times M_2$.
 ### PreMitigationDamageEvent
 First we check if the damage is meant to be true damage (damage meant to ignore any defences) and if it is, stop now and damage the target with however much we've calculated so far.
 
