@@ -20,6 +20,23 @@ The actual contents of the files are pretty self-explanatory. In the files suffi
   - Damage Class multipliers are multipliers where 1.0 = 1x, 2.0 = 2x, 0.5 = 0.5x, etc..
   - If you're trying to "convert" a weapon's damage from physical to something else, you have to add a negative modifier equal to the weapons regular damage. Again using the example of an Enchanter's Sword from Ars Nouveau: If I were trying to make this sword do entirely magic damage, I would put -7 physical damage and +7 magic damage in the _flat file.
 
+# Compat
+Some mods, such as L_Ender's Cataclysm and Epic Knights have weapons that are incompatible with IDF's config system. In the compat folder, you will find two files called compat_items.json and compat_mods.json. In compat_items.json, you can add item registry names. Any items included here will use a workaround method to apply the config attributes at a slight cost to performance. In compat_mods.json you will enter modid's. Any items from a modid in this file will use the aforementioned workaround. Below are examples of what these files should look like using L_Ender's Cataclysm as an example.
+
+This compat_items.json makes The Incinerator from L_Ender's Cataclysm mod use the workaround config method.
+```
+[
+    "cataclysm:incinerator"
+]
+```
+
+This compat_mods.json makes all items from L_Ender's Cataclysm use the workaround config method.
+```
+[
+    "cataclysm"
+]
+```
+
 # Entity Data
 Here will be where you can edit the attributes of any mobs in the game. The file will auto-populate itself from every EntityType in your game that isn't the MobCategory "misc". This is to avoid having things like ArrowEntities in the file. The problem is that for some reason Mojang decided an Iron Golem is a misc entity. Logical.
 
