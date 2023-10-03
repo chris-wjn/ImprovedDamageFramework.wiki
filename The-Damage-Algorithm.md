@@ -11,7 +11,7 @@ public static double armourFormula(double d) {
 ```
 After grabbing all these values, we pass them into the PreDamageMultipliersEvent so that I and other modders can use the values if they wish.
 ### Calculating Force/Weight multiplier and Damage Class multipliers.
-After the PreDamageMultipliersEvent has been fired, we take the values and calculate a multiplier by the formula $\frac{\sqrt{F}}{\sqrt{W}}$, where $F$ = Force, and $W$ = Weight. This multiplier is clamped between 0.25 and 2, so at most the attack can deal 2x damage and at worst the attack can be reduced to 1/4th damage. Let's call this multiplier value $M_1$.
+After the PreDamageMultipliersEvent has been fired, we take the values and calculate a multiplier by the formula $\frac{\sqrt{F}}{\sqrt{W}}$, where $F$ = Force, and $W$ = Weight. This multiplier is clamped between 0.5 and 2, so at most the attack can deal 2x damage and at worst the attack can be reduced to half damage. Let's call this multiplier value $M_1$.
 
 The target is then knocked back by the attack's knockback value multiplied by $M_1$.
 
