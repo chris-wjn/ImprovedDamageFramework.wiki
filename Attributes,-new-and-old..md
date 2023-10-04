@@ -5,7 +5,7 @@ Defence stats work a little differently than how you might expect. On items and 
 ## Weight and Force
 Weight and Force are two very important attributes for IDF. Weight represents the literal weight of an entity, whereas Force represents the kinetic energy or momentum of an attack. I introduced these two stats as an effective way of representing weapon weight. Imagine trying to hit an elephant with a wooden sword; it would just bounce off. For bows, force is multiplied by the velocity of the arrow.
 
-While Force is an entirely new attribute introduced by IDF, Weight is the Armor Toughness attribute from vanilla Minecraft but renamed.
+While Force is an entirely new attribute introduced by IDF, Weight is the Armor Toughness attribute from vanilla Minecraft but renamed. **Weight also affects player hunger.** The heavier you are, the faster your food exhausts.
 ## Damage Classes
 Damage Classes are multipliers for types of damage that you might find in the game. For example, swords slash, arrows pierce, and shovels hit with blunt force. Every entity has a multiplier for each of the three damage classes (Slash, Pierce, Strike) ranging from 0 to positive infinity, where 1.0 is the default. So an entity with 1.0 Strike Multiplier would take normal damage from strike damage, but an entity with a 1.25 Strike Multiplier would take 125% damage from strike damage.
 
