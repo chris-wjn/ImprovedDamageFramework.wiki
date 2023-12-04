@@ -2,11 +2,16 @@
 IDF changes the way attribute modifiers are added to players. IDF will combine all the attribute modifiers into one addition modifier before applying them to the player for attributes that are meant to be the "primary" attribute of an item. For weapons (items in weapon_items_flat.json), this is all the elemental damages, attack speed and knockback, armour pen, force, lifesteal, crit damage and chance, and accuracy. For armour, (items in armour_items_flat.json), this is all the elemental resistances, weight, knockback resistance, evasion, and damage class multipliers.
 
 For example, if you added a +5 physical damage modifier to a sword, and a +25% physical damage multiplier, here's how the calculation would change:
+
 VANILLA:
 (Base attack damage + any other additional modifiers to the player + sword attack damage) * 1.25 = total attack damage
+
 (1 + 0 + 5) * 1.25 = 7.5
+
 IDF:
+
 (Base attack damage + any other additional modifiers to the player) + (sword attack damage * 1.25) = total attack damage
+
 (1 + 0) + (5 * 1.25) = 7.25
 
 ## Elements
