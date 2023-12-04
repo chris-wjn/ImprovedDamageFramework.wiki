@@ -1,5 +1,5 @@
 ## Modifier Application
-IDF changes the way attribute modifiers are added to players. IDF will combine all the attribute modifiers into one addition modifier before applying them to the player for attributes that are meant to be the "primary" attribute of an item. For weapons (items in weapon_items_flat.json), this is all the elemental damages, attack speed and knockback, armour pen, force, lifesteal, crit damage and chance, and accuracy. For armour, (items in armour_items_flat.json), this is all the elemental resistances, weight, knockback resistance, evasion, and damage class multipliers.
+IDF changes the way attribute modifiers are added to players. IDF will combine all the attribute modifiers into one addition modifier before applying them to the player for attributes that are meant to be a "primary" attribute of an item. For weapons (items in weapon_items_flat.json), this is all the elemental damages, attack speed and knockback, armour pen, force, lifesteal, crit damage and chance, and accuracy. For armour, (items in armour_items_flat.json), this is all the elemental resistances, weight, knockback resistance, evasion, and damage class multipliers.
 
 For example, if you added a +5 physical damage modifier to a sword, and a +25% physical damage multiplier, here's how the calculation would change:
 
