@@ -3,10 +3,12 @@ IDF changes the way attribute modifiers are added to players. IDF will combine a
 
 For example, if you added a +5 physical damage modifier to a sword, and a +25% physical damage multiplier, here's how the calculation would change:
 
-VANILLA:
-(Base attack damage + any other additional modifiers to the player + sword attack damage) * 1.25 = total attack damage
-
-(1 + 0 + 5) * 1.25 = 7.5
+Let $B =$ base physical damage of the player, $M_1 =$ any other addition modifiers to the player(from other items for example),\
+$M_2 =$ any other multiply modifiers to the player, $B_T =$ total physical damage attribute of the player.\
+VANILLA:\
+ -> $(B + M_1 + 5) \times (1.25 + M_2) = B_T$\
+ So, in this case, assuming no other modifiers:\
+ -> $(1 + 0 + 5) \times (1.25 + 0) = 7.5$
 
 IDF:
 
