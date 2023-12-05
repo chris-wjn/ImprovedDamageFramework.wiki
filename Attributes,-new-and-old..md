@@ -13,11 +13,11 @@ $M_{S_1} =$ the sword's physical damage multiplier modifier\
 $M_{O_0} =$ any other addition modifiers from other equipment\
 $M_{O_1} =$ any other multiply modifiers from other equipment
 
-### VANILLA:
+### VANILLA
 $(D_B + M_{O_0} + M_{S_0}) \times (1 + M_{O_1} + M_{S_1}) = D_T$\
 plug in numbers from example, and assume no other modifiers to physical damage attribute:\
 $(1 + 0 + 5) \times (1 + 0 + 0.25) = 7.5$
-### IDF:
+### IDF
 $(D_B + M_{O_0} + (M_{S_0} \times (1 + M_{S_1})) \times (1 + M_{O_1}) = D_T$\
 plug in numbers from example, and assume no other modifiers to physical damage attribute:\
 $(1 + 0 + (5 \times (1 + 0.25)) \times (1 + 0) = 7.25$
