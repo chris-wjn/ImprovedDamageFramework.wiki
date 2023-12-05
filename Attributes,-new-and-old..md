@@ -1,20 +1,26 @@
 ## Modifier Application
-IDF changes the way attribute modifiers are added to players. IDF will combine all the attribute modifiers into one addition modifier before applying them to the player for attributes that are meant to be a "primary" attribute of an item. For weapons (items in weapon_items_flat.json), this is all the elemental damages, attack speed and knockback, armour pen, force, lifesteal, crit damage and chance, and accuracy. For armour, (items in armour_items_flat.json), this is all the elemental resistances, weight, knockback resistance, evasion, and damage class multipliers.
+IDF changes the way attribute modifiers are added to players. IDF defines certain attributes as "primary" attributes of items depending on what the item is. For example, weapons' primary attribute would be "attacking" attributes. Elemental damage, lifesteal, attack speed, etc. Armour items' primary attributes would be "defensive" attributes. Elemental defences, weight, damage class multipliers, etc.
 
-For example, if you added a +5 physical damage modifier to a sword, and a +25% physical damage multiplier, here's how the calculation would change:
+Primary attribute modifiers for an item are collected ***before*** being added to the player and calculated into a single addition modifier. This is done for balancing and ease of config. Multiplier operation modifiers can still be added, but they must be placed on equipment that doesn't usually have the specified stat. For example, a diamond chestplate could grant +25% fire damage, and it would multiply the player's total fire damage by 125% as expected, but +25% fire damage on a sword would only multiply the sword's fire damage, before adding it to the player as a sum.
 
-Let $B =$ base physical damage of the player, $M_1 =$ any other addition modifiers to the player(from other items for example),\
-$M_2 =$ any other multiply modifiers to the player, $B_T =$ total physical damage attribute of the player.\
-VANILLA:\
- -> $(B + M_1 + 5) \times (1.25 + M_2) = B_T$\
- So, in this case, assuming no other modifiers:\
- -> $(1 + 0 + 5) \times (1.25 + 0) = 7.5$
+Let's look at an example where a sword has modifiers of +5 Physical Damage, and +25% Physical Damage.
 
-IDF:
+Let:\
+$D_B =$ base physical damage of the player\
+$D_T =$ total physical damage attribute of the player.\
+$M_{S_0} =$ the sword's physical damage addition modifier\
+$M_{S_1} =$ the sword's physical damage multiplier modifier\
+$M_{O_0} =$ any other addition modifiers from other equipment\
+$M_{O_1} =$ any other multiply modifiers from other equipment
 
-(Base attack damage + any other additional modifiers to the player) + (sword attack damage * 1.25) = total attack damage
-
-(1 + 0) + (5 * 1.25) = 7.25
+### VANILLA:
+$(D_B + M_{O_0} + M_{S_0}) \times (1 + M_{O_1} + M_{S_1}) = D_T$\
+plug in numbers from example, and assume no other modifiers to physical damage attribute:\
+$(1 + 0 + 5) \times (1 + 0 + 0.25) = 7.5$
+### IDF:
+$(D_B + M_{O_0} + (M_{S_0} \times (1 + M_{S_1})) \times (1 + M_{O_1}) = D_T$\
+plug in numbers from example, and assume no other modifiers to physical damage attribute:\
+$(1 + 0 + (5 \times (1 + 0.25)) \times (1 + 0) = 7.25$
 
 ## Elements
 There are 7 elements in IDF. Physical, Fire, Water, Lightning, Magic, Dark, and Holy. Each element has a "damage" attribute and a "defence" attribute (i.e the player and all mobs have fire damage, fire defence, water damage, etc...). The physical element is simply the Attack Damage and Armor attributes from vanilla Minecraft but renamed to fit in with the other elements.
