@@ -20,6 +20,9 @@ The actual contents of the files are pretty self-explanatory. In the files suffi
   - Damage Class multipliers are multipliers where 1.0 = 1x, 2.0 = 2x, 0.5 = 0.5x, etc..
   - If you're trying to "convert" a weapon's damage from physical to something else, you have to add a negative modifier equal to the weapons regular damage. Again using the example of an Enchanter's Sword from Ars Nouveau: If I were trying to make this sword do entirely magic damage, I would put -7 physical damage and +7 magic damage in the _flat file.
 
+# Presets
+Presets are user-defined in presets.json. They can only be applied to items, not entities, and they will be applied in addition to the other attributes defined for the item in the config. You can see some default presets included by default. You can add more than 1 of the same preset to the same item, and it will duplicate the modifiers defined in that preset as expected.
+
 # Compat
 Some mods, such as L_Ender's Cataclysm and Epic Knights have weapons that are incompatible with IDF's config system. In the compat folder, you will find two files called compat_items.json and compat_mods.json. In compat_items.json, you can add item registry names. Any items included here will use a workaround method to apply the config attributes at a slight cost to performance. In compat_mods.json you will enter modid's. Any items from a modid in this file will use the aforementioned workaround. Below are examples of what these files should look like using L_Ender's Cataclysm as an example.
 
