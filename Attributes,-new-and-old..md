@@ -13,14 +13,25 @@ $M_{S_1} =$ the sword's physical damage multiplier modifier\
 $M_{O_0} =$ any other addition modifiers from other equipment\
 $M_{O_1} =$ any other multiply modifiers from other equipment
 
-### VANILLA
+VANILLA:
+
 $(D_B + M_{O_0} + M_{S_0}) \times (1 + M_{O_1} + M_{S_1}) = D_T$\
 plug in numbers from example, and assume no other modifiers to physical damage attribute:\
 $(1 + 0 + 5) \times (1 + 0 + 0.25) = 7.5$
-### IDF
+
+IDF:
+
 $(D_B + M_{O_0} + (M_{S_0} \times (1 + M_{S_1})) \times (1 + M_{O_1}) = D_T$\
 plug in numbers from example, and assume no other modifiers to physical damage attribute:\
 $(1 + 0 + (5 \times (1 + 0.25)) \times (1 + 0) = 7.25$
+
+### Multipliers
+So, if multipliers are calculated on a per-item basis, how do negative multipliers work? Or multipliers on negative values? For example, if I add a +25% physical damage modifier to a sword that has a -2 physical damage modifier already, would that total to -2.25 physical damage? or -1.75 physical damage?
+
+The answer is the second one. Since there are multipliers that are usually negative (attack speed, for example), IDF defines multiplier modifiers as strictly increasing the total value if the multiplier is > 0, and strictly decreasing the total value if the multiplier is < 0. For example, swords usually have an attack speed modifier of -2.4. Adding +25% attack speed to this would make the total -1.6.
+
+The exact math behind this is simply,
+If the sum of the addition modifiers is negative, change the multiply_total operator to its reciprocal. I.e., $$1/M$$.
 
 ## Elements
 There are 7 elements in IDF. Physical, Fire, Water, Lightning, Magic, Dark, and Holy. Each element has a "damage" attribute and a "defence" attribute (i.e the player and all mobs have fire damage, fire defence, water damage, etc...). The physical element is simply the Attack Damage and Armor attributes from vanilla Minecraft but renamed to fit in with the other elements.
